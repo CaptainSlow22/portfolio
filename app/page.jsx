@@ -12,6 +12,10 @@ const ibmPlexSerif = IBM_Plex_Serif({
 
 const videos = [
   {
+    title: "Moana's Birthday Party",
+    embedUrl: "https://pub-b5d9d26f3fa74035b3467ab52da5e12d.r2.dev/INCEPUT%20PENTRU%20SITE.mp4",
+  },
+  {
     title: "Photoshoot Reel #1",
     embedUrl: "https://pub-b5d9d26f3fa74035b3467ab52da5e12d.r2.dev/photoshoot_reel_1.mp4",
   },
